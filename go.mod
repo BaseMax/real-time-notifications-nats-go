@@ -7,7 +7,7 @@ require (
 	github.com/gorilla/websocket v1.5.3
 	github.com/joho/godotenv v1.5.1
 	github.com/labstack/echo-jwt/v4 v4.2.0
-	github.com/labstack/echo/v4 v4.16.1
+	github.com/labstack/echo/v4 v4.16.3
 	github.com/nats-io/nats.go v1.39.1
 	github.com/rabbitmq/amqp091-go v1.14.0
 	gorm.io/driver/postgres v1.5.2
